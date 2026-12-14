@@ -1,0 +1,8 @@
+{
+  "name": "VerdictGate — Agent Evaluation Harness",
+  "description": "Agent evaluation harness with four-type fault injection, deterministic trace assertions, calibrated boolean semantic judging, and CI release gates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
